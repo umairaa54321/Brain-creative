@@ -1,0 +1,1076 @@
+/* ================= GOOGLE FONTS ================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Inter', sans-serif; 
+}
+
+body {
+    color: #cbd5e1;
+    background: #0f172a;
+    font-size: 16px;
+}
+
+.container { 
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+/* ================= HEADER ================= */
+.site-header {
+    background: #f8f9fa;
+    padding: 15px 0;
+    border-bottom: 2px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-wrap { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.header-logos { display: flex; align-items: center; gap: 25px; }
+.brand { display: flex; align-items: center; gap: 15px; text-decoration: none; }
+
+.main-logo { 
+    height: 75px; 
+    width: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #2a2a8d;
+    padding: 3px;
+    border: 2px solid #97bcec;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.brand-name { 
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700; 
+    color: #0f172a;
+    letter-spacing: 0.5px;
+}
+
+.divider { font-size: 35px; color: #cbd5e1; font-weight: 300; }
+
+.partner-logo { 
+    height: 75px;
+    width: auto; 
+    object-fit: contain; 
+    mix-blend-mode: multiply;
+}
+
+.nav-links { list-style: none; display: flex; gap: 35px; }
+.nav-links a { 
+    color: #1e293b; 
+    text-decoration: none; 
+    font-weight: 600; 
+    font-size: 17px;
+    transition: 0.3s;
+}
+.nav-links a:hover, .nav-links a.active { color: #06b6d4; }
+
+/* ================= HERO SECTION ================= */
+.hero {
+    position: relative;
+    background: #0f5995;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 0;
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+.hero-content { position: relative; z-index: 2; max-width: 900px; }
+
+.hero h1 { 
+    font-family: 'Playfair Display', serif;
+    font-size: 58px; 
+    color: #ffffff;
+    margin-bottom: 25px; 
+    line-height: 1.2;
+}
+.hero p { 
+    font-size: 20px; 
+    color: #a3b9d7;
+    margin: 0 auto 40px; 
+    font-weight: 300;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+    display: inline-block;
+    padding: 16px 40px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-primary { 
+    background: #06b6d4; 
+    color: #08132e; 
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.3);
+}
+.btn-primary:hover { 
+    background: #0891b2; 
+    transform: translateY(-3px); 
+}
+
+.btn-dark { 
+    background: #0f172a; 
+    color: #ffffff; 
+    border: 1px solid #334155;
+}
+.btn-dark:hover { 
+    background: #1e293b; 
+    transform: translateY(-3px); 
+}
+
+/* ================= FEATURES SECTION ================= */
+.features { padding: 100px 0; background: #0f172a; }
+.section-title { 
+    text-align: center; 
+    font-family: 'Playfair Display', serif;
+    font-size: 42px; 
+    color: #ffffff; 
+    margin-bottom: 15px; 
+}
+.section-subtitle { 
+    text-align: center; 
+    color: #94a3b8; 
+    margin-bottom: 60px; 
+    font-size: 18px; 
+}
+
+.cards { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    gap: 30px; 
+}
+.card {
+    background: #1e293b;
+    padding: 50px 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    text-align: center;
+    transition: 0.4s;
+}
+.card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 30px rgba(6, 182, 212, 0.1); 
+    border-color: #06b6d4; 
+}
+.card-icon { font-size: 50px; margin-bottom: 20px; }
+.card h3 { color: #ffffff; font-size: 24px; margin-bottom: 15px; }
+.card p { color: #94a3b8; font-size: 16px; }
+
+/* ================= CTA SECTION ================= */
+.cta-wrapper { background: #0f172a; padding: 80px 0; }
+.cta-box {
+    background: #1e293b;
+    padding: 60px 40px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #334155;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.cta-box h2 { color: #ffffff; font-family: 'Playfair Display', serif; font-size: 36px; margin-bottom: 15px; }
+.cta-box p { color: #94a3b8; font-size: 18px; margin-bottom: 30px; }
+
+/* ================= FOOTER ================= */
+.site-footer {
+    background: #1e293b;
+    color: #64748b;
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid #334155;
+    font-size: 15px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .nav-wrap { flex-direction: column; gap: 20px; }
+    .header-logos { flex-direction: column; gap: 10px; }
+    .divider { display: none; }
+    .hero h1 { font-size: 38px; }
+    .hero { padding: 60px 0; }
+    .nav-links { gap: 20px; }
+}
+
+/* ================= ABOUT PAGE STYLES ================= */
+
+.page-hero {
+    background: #125d99;
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+}
+.page-hero h1 { 
+    font-family: 'Playfair Display', serif;
+    font-size: 48px; 
+    color: #ffffff; 
+    margin-bottom: 15px;
+}
+.page-hero p {
+    color: #94a3b8;
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.about-content {
+    padding: 100px 0;
+    background: #0f172a;
+}
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.about-text p {
+    color: #94a3b8;
+    font-size: 17px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+.about-text strong {
+    color: #06b6d4;
+}
+
+.section-title-left {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.about-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.info-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #06b6d4;
+    transition: 0.3s;
+}
+.info-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px rgba(6, 182, 212, 0.1);
+}
+.info-card .card-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.info-card h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.info-card p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+.about-offer {
+    padding: 100px 0;
+    background: #1e293b;
+}
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+.offer-item {
+    background: #0f172a;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    text-align: center;
+}
+.offer-item h3 {
+    color: #06b6d4;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.offer-item p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+.partner-cta {
+    background: #0f172a;
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
+.partner-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+.partner-cta p {
+    color: #94a3b8;
+    font-size: 18px;
+}
+
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .page-hero h1 { font-size: 36px; }
+}
+
+/* ================= FEES PAGE SPECIFIC STYLES ================= */
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.fees-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #125d99;
+    text-align: left;
+}
+.fees-table th, .fees-table td {
+    padding: 20px 25px;
+    border-bottom: 1px solid #334155;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+.fees-table th {
+    background: #0f172a;
+    color: #06b6d4;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+.fees-table tbody tr {
+    transition: 0.3s;
+}
+.fees-table tbody tr:hover {
+    background: #26334d;
+}
+.fees-table td strong {
+    color: #ffffff;
+}
+
+.note {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.fees-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 80px;
+}
+
+.document-card {
+    background: #1e293b;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border-top: 4px solid #06b6d4;
+    border: 1px solid #334155;
+    transition: 0.4s;
+}
+.document-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(6, 182, 212, 0.1);
+    border-color: #06b6d4;
+}
+
+.doc-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.document-card h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.doc-list {
+    list-style: none;
+}
+.doc-list li {
+    color: #94a3b8;
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.doc-text {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+.steps p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+}
+.steps p span {
+    background: #06b6d4;
+    color: #0f172a;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ================= ABOUT PAGE - CORE VALUES ================= */
+.core-values-section {
+    margin-top: 80px;
+    border-top: 1px solid #334155;
+    padding-top: 60px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.value-item {
+    background: #1e293b;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+.value-item:hover {
+    transform: translateY(-5px);
+    border-color: #06b6d4;
+    box-shadow: 0 10px 20px rgba(6,182,212,0.1);
+}
+
+.val-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.value-item h4 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.value-item p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* ================= PROJECTS PAGE ================= */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+}
+
+.project-card {
+    background: #125d99;
+    padding: 40px;
+    border-radius: 15px;
+    border-top: 5px solid #06b6d4;
+    border-left: 1px solid #334155;
+    border-right: 1px solid #334155;
+    border-bottom: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(6, 182, 212, 0.1);
+}
+
+.project-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.project-number {
+    background: #f1d417;
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 20px;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
+
+.project-card h3 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+.project-desc {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.project-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.project-list li {
+    color: #cbd5e1;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ecosystem-strip {
+    background: #06b6d4;
+    margin-top: 80px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+.ecosystem-strip h2 {
+    color: #0f172a;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= HOME PAGE - PROJECTS PREVIEW ================= */
+.projects-preview {
+    padding: 100px 0;
+    background: #1e293b;
+}
+
+.preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.preview-card {
+    background: #0f172a;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #334155;
+    transition: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.preview-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 4px;
+    background: #06b6d4;
+    transform: scaleX(0);
+    transition: 0.4s;
+    transform-origin: left;
+}
+
+.preview-card:hover::before {
+    transform: scaleX(1);
+}
+
+.preview-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(6, 182, 212, 0.15);
+}
+
+.preview-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.preview-card h3 {
+    color: #ffffff;
+    font-size: 24px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.preview-card p {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ================= BEAUTIFUL FEES TABLE ================= */
+.table-wrapper {
+    background: #1e293b;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border: 1px solid #334155;
+}
+
+.fees-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    background: transparent;
+}
+
+.fees-table th {
+    background: transparent;
+    color: #06b6d4;
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+}
+
+.fees-table td {
+    background: #0f172a;
+    padding: 20px;
+    text-align: center;
+    border: none;
+    transition: 0.3s;
+}
+
+.fees-table td:first-child {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.fees-table td:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.fees-table tr:hover td {
+    background: #162032;
+    transform: scale(1.01);
+}
+
+.class-badge {
+    background: rgba(6, 182, 212, 0.1);
+    color: #06b6d4;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: 600;
+    border: 1px solid rgba(6, 182, 212, 0.3);
+}
+
+.price-tag {
+    color: #cbd5e1;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.highlight-price {
+    color: #f1d417;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* ================= HORIZONTAL ICONS SECTION ================= */
+.icon-projects-section {
+    background: #0f172a;
+    padding: 50px 0;
+    border-bottom: 1px solid #1e293b;
+}
+
+.icon-projects-grid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 15px;
+}
+
+.icon-projects-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.icon-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    min-width: 110px;
+    transition: 0.3s;
+}
+
+.icon-box:hover {
+    transform: translateY(-8px);
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background: #1e293b;
+    border: 3px solid #f1d417;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.icon-box:hover .icon-circle {
+    background: #f1d417;
+    color: #0f172a;
+    box-shadow: 0 8px 25px rgba(241, 212, 23, 0.4);
+}
+
+.icon-box h4 {
+    color: #e2e8f0;
+    font-size: 15px;
+    text-align: center;
+    font-weight: 500;
+    line-height: 1.4;
+    max-width: 110px;
+}
+/* ================= PRICING SECTION ================= */
+
+.pricing-section {
+    padding: 80px 0;
+    background: #0f172a;
+}
+
+/* Tabs */
+.pricing-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 14px 30px;
+    background: #1e293b;
+    color: #94a3b8;
+    border: 2px solid #334155;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Inter', sans-serif;
+}
+
+.tab-btn:hover {
+    border-color: #06b6d4;
+    color: #06b6d4;
+}
+
+.tab-btn.active {
+    background: #06b6d4;
+    color: #0f172a;
+    border-color: #06b6d4;
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.3);
+}
+
+/* Tab Content */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Pricing Grid */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Pricing Card */
+.pricing-card {
+    background: #1e293b;
+    padding: 40px 30px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    position: relative;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(6, 182, 212, 0.15);
+    border-color: #06b6d4;
+}
+
+/* Featured Card */
+.pricing-card.featured {
+    border: 2px solid #f1d417;
+    box-shadow: 0 10px 30px rgba(241, 212, 23, 0.15);
+}
+
+.pricing-card.featured:hover {
+    box-shadow: 0 20px 45px rgba(241, 212, 23, 0.25);
+}
+
+/* Popular Badge */
+.popular-badge {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background: #f1d417;
+    color: #0f172a;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Tier Badge */
+.tier-badge {
+    display: inline-block;
+    background: rgba(6, 182, 212, 0.1);
+    color: #06b6d4;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    align-self: flex-start;
+    border: 1px solid rgba(6, 182, 212, 0.3);
+}
+
+/* Card Title */
+.pricing-card h3 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Price */
+.price {
+    font-size: 36px;
+    font-weight: 700;
+    color: #06b6d4;
+    margin-bottom: 5px;
+    line-height: 1.2;
+}
+
+.price span {
+    font-size: 16px;
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+/* Tier Description */
+.tier-desc {
+    color: #f1d417;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    font-style: italic;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Features List */
+.pricing-features {
+    list-style: none;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.pricing-features li {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+/* ================= PRICING NOTES ================= */
+
+.pricing-notes {
+    background: #1e293b;
+    padding: 40px 35px;
+    border-radius: 15px;
+    margin-top: 60px;
+    border-left: 4px solid #06b6d4;
+}
+
+.pricing-notes h3 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.pricing-notes ul {
+    list-style: none;
+}
+
+.pricing-notes li {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+    padding-left: 20px;
+    position: relative;
+}
+
+.pricing-notes li::before {
+    content: "•";
+    color: #06b6d4;
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: -2px;
+    font-weight: bold;
+}
+
+/* ================= PROGRAMME PILLARS ================= */
+
+.programme-pillars {
+    background: #1e293b;
+    padding: 40px 35px;
+    border-radius: 15px;
+    margin-top: 30px;
+    border-left: 4px solid #f1d417;
+}
+
+.programme-pillars h3 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.pillars-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pillars-grid span {
+    background: rgba(6, 182, 212, 0.1);
+    color: #06b6d4;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(6, 182, 212, 0.3);
+    transition: 0.3s;
+    cursor: default;
+}
+
+.pillars-grid span:hover {
+    background: #06b6d4;
+    color: #0f172a;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .pricing-tabs {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tab-btn {
+        width: 100%;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price {
+        font-size: 30px;
+    }
+
+    .pricing-notes,
+    .programme-pillars {
+        padding: 30px 25px;
+    }
+}
